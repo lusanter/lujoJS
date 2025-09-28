@@ -15,13 +15,16 @@ export class NavbarComponent {
     this.menuOpen = !this.menuOpen;
   }
 
-  onNavClick(targetId: string) {
-    this.menuOpen = false; 
-    const target = document.querySelector(targetId);
+  onNavClick(event: Event, targetId: string) {
+    event.preventDefault(); // 🚫 detiene el salto ANTES de que ocurra
+    this.menuOpen = false;
+
+    const target = document.getElementById(targetId);
     if (target) {
       const navHeight = (document.querySelector('.navbar') as HTMLElement).offsetHeight;
       const targetPosition = target.getBoundingClientRect().top + window.scrollY - navHeight;
 
+      // ✅ desplazamiento suave
       window.scrollTo({
         top: targetPosition,
         behavior: 'smooth'
