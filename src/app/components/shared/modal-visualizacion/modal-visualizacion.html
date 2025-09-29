@@ -1,0 +1,18 @@
+@if (isOpen){
+    <div class="modal-overlay" (click)="closeModal()">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+
+    <div class="modal-left">
+      <img [src]="imagen" alt="Producto" />
+    </div>
+
+    <div class="modal-right">
+      <h2>{{ titulo }}</h2>
+      <p>{{ descripcion }}</p>
+      <button (click)="probarIA()">PROBAR CON IA</button>
+    </div>
+
+    <span class="close-btn" (click)="closeModal()">×</span>
+  </div>
+</div>
+}

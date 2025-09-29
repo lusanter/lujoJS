@@ -1,0 +1,15 @@
+<section class="demo">
+  <div class="card" (click)="abrirModal()">
+    <img [src]="imagen" alt="Prenda de ropa" />
+    <p>{{ titulo }}</p>
+  </div>
+</section>
+
+
+<app-modal-visualizacion
+  [isOpen]="modalAbierto"
+  [imagen]="imagen"
+  [titulo]="titulo"
+  [descripcion]="descripcion"
+  (close)="cerrarModal()"
+></app-modal-visualizacion>
