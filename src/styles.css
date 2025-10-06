@@ -1,11 +1,16 @@
-html {
-    scroll-behavior: smooth;
-}
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+/* Desactivar el comportamiento de scroll suave del navegador */
+html {
+    scroll-behavior: auto !important;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 :root {
@@ -54,7 +59,7 @@ body {
 }
 
 
-/* Animaciones */
+
 @keyframes fadeInUp {
     from {
         opacity: 0;

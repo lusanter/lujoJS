@@ -5,11 +5,10 @@
     </div>
 
     <div class="nav-menu" [ngClass]="{ 'active': menuOpen }">
-      <a href="#home" class="nav-link" (click)="onNavClick($event, 'home')">Inicio</a>
-      <a href="#collections" class="nav-link" (click)="onNavClick($event, 'collections')">Colecciones</a>
-    <!--  <a href="#bridal" class="nav-link" (click)="onNavClick($event, 'bridal')">Novias</a> -->
-      <a href="#about" class="nav-link" (click)="onNavClick($event, 'about')">Nosotros</a>
-      <a href="#contact" class="nav-link" (click)="onNavClick($event, 'contact')">Contacto</a>
+      <a (click)="scrollToSection('home', $event)" class="nav-link">Inicio</a>
+      <a (click)="scrollToSection('collections', $event)" class="nav-link" >Colecciones</a>
+      <a (click)="scrollToSection('about', $event)" class="nav-link">Nosotros</a>
+      <a (click)="scrollToSection('contact', $event)" class="nav-link">Contacto</a>
       <a routerLink="/demo" class="nav-link">demo</a>
 
     </div>
